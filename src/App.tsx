@@ -4,6 +4,7 @@ import { PhoneShell } from './components/PhoneShell'
 import { AppHeader } from './components/AppHeader'
 import { BottomNav } from './components/BottomNav'
 import { DemoControls } from './components/DemoControls'
+import { DemoFab } from './components/DemoFab'
 import { HomeScreen } from './screens/HomeScreen'
 import { TransferScreen } from './screens/TransferScreen'
 import { InterventionChat } from './screens/InterventionChat'
@@ -65,6 +66,7 @@ function Shell() {
           ) : (
             <PhoneApp />
           )}
+          <DemoFab />
           <DemoControls />
         </>
       ) : (
